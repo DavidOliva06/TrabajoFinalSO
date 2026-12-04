@@ -1,0 +1,10 @@
+build/
+build-*/
+out/
+CMakeLists.txt.user*
+*.exe
+*.o
+*.obj
+.vs/
+.vscode/
+.qtcreator/
